@@ -17,4 +17,7 @@ app.use('/api/community', communityRoutes);
 app.use('/api', creditRoutes);
 
 await connectDB();
+app.get("/", (req, res) => {
+    res.send("QuickGPT Backend is running successfully!");
+});
 app.listen(PORT, () => console.log(`API running on http://localhost:${PORT}`));

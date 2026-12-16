@@ -1,0 +1,13 @@
+:root { --bg:#fff; --fg:#111827; --muted:#8b93a3; --line:#d5d8df; --soft:#faf5ff; }
+body.dark { --bg:#17121f; --fg:#f3f4f6; --muted:#9ca3af; --line:#3b334a; --soft:#251d33; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:Outfit,sans-serif; background:var(--bg); color:var(--fg); }
+button, input, select { font:inherit; color:inherit; }
+button { cursor:pointer; background:none; border:0; }
+input:not([type=checkbox]), select { background:var(--bg); border:1px solid var(--line); border-radius:6px; padding:11px; }
+small { display:block; color:var(--muted); font-size:13px; }
+img { max-width:100%; border-radius:8px; }
+.primary { background:linear-gradient(90deg,#a855f7,#3b82f6); color:#fff; padding:13px; border-radius:6px; }
+.card { border:1px solid var(--line); border-radius:6px; padding:11px; text-align:left; }
+.row { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-shrink:0; }
+.center { text-align:center; margin-top:30vh; }
